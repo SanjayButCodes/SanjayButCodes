@@ -5,12 +5,12 @@
 <h1 align="center">Sanjay Deep G</h1>
 
 <p align="center">
-  B.Tech student in <b>Artificial Intelligence &amp; Data Engineering</b> at <b>IIT Ropar</b><br>
+  B.Tech student in <b>Artificial Intelligence &amp; Data Engineering</b> (AIDE'30) at <b>IIT Ropar</b><br>
   I build connected products: web apps, servers and the hardware they talk to, and I design the UI/UX myself.
 </p>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/sanjay-gangishetty-2b4b42410/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+  <a href="https://www.linkedin.com/in/sanjay-deep-gangishetty-2b4b42410/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
   <a href="https://sanjaybutcodes.github.io"><img src="https://img.shields.io/badge/Portfolio-111827?style=for-the-badge&logo=githubpages&logoColor=white" alt="Portfolio"></a>
   <a href="https://sanjaybutcodes.github.io/Sanjay-Deep-G-Resume.pdf"><img src="https://img.shields.io/badge/Resume-PDF-B91C1C?style=for-the-badge&logo=readme&logoColor=white" alt="Resume"></a>
 </p>
@@ -51,3 +51,13 @@ An open-source smart bicycle lock built as a team project. A split-node design s
 <a href="https://github.com/SanjayButCodes/Aegis-Smart-Cycle-Lock"><img src="https://raw.githubusercontent.com/SanjayButCodes/Aegis-Smart-Cycle-Lock/main/docs/screenshots/simulator.png" alt="Aegis interactive simulator" width="700"></a>
 
 `ESP32` `Arduino` `C++` `PCB design` `3D-printed CAD` `HTML simulator`
+
+---
+
+## GitHub stats
+
+<p align="center">
+  <img width="280" alt="GitHub stats" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=SanjayButCodes&theme=tokyonight" />
+  <img width="280" alt="Top languages by repo" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=SanjayButCodes&theme=tokyonight" />
+  <img width="280" alt="Top languages by commit" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=SanjayButCodes&theme=tokyonight" />
+</p>
