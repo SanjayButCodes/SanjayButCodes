@@ -1,8 +1,8 @@
 <p align="center">
-  <img src="https://avatars.githubusercontent.com/u/246507722?v=4" width="120" height="120" style="border-radius:50%" alt="Sanjay Deep Gangishetty">
+  <img src="assets/avatar.png" width="120" height="120" alt="Sanjay Deep G">
 </p>
 
-<h1 align="center">Sanjay Deep Gangishetty</h1>
+<h1 align="center">Sanjay Deep G</h1>
 
 <p align="center">
   B.Tech student in <b>Artificial Intelligence &amp; Data Engineering</b> at <b>IIT Ropar</b><br>
@@ -12,6 +12,7 @@
 <p align="center">
   <a href="https://www.linkedin.com/in/sanjay-gangishetty-2b4b42410/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
   <a href="https://sanjaybutcodes.github.io"><img src="https://img.shields.io/badge/Portfolio-111827?style=for-the-badge&logo=githubpages&logoColor=white" alt="Portfolio"></a>
+  <a href="https://sanjaybutcodes.github.io/Sanjay-Deep-G-Resume.pdf"><img src="https://img.shields.io/badge/Resume-PDF-B91C1C?style=for-the-badge&logo=readme&logoColor=white" alt="Resume"></a>
 </p>
 
 <p align="center"><i>Open to internships and collaborations. The fastest way to reach me is LinkedIn.</i></p>
