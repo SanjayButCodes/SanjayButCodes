@@ -6,7 +6,7 @@
 
 <p align="center">
   B.Tech student in <b>Artificial Intelligence &amp; Data Engineering</b> at <b>IIT Ropar</b><br>
-  I build connected products: web apps, servers and the hardware they talk to.
+  I build connected products: web apps, servers and the hardware they talk to, and I design the UI/UX myself.
 </p>
 
 <p align="center">
