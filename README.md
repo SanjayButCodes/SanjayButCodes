@@ -2,7 +2,7 @@
   <img src="https://avatars.githubusercontent.com/u/246507722?v=4" width="120" height="120" style="border-radius:50%" alt="Sanjay Gangishetty">
 </p>
 
-<h1 align="center">Sanjay Gangishetty</h1>
+<h1 align="center">Sanjay</h1>
 
 <p align="center">
   B.Tech student in <b>Artificial Intelligence &amp; Data Engineering</b> at <b>IIT Ropar</b><br>
