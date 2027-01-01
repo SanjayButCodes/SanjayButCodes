@@ -64,6 +64,10 @@ An open-source smart bicycle lock built as a team project. A split-node design s
 ## GitHub stats
 
 <p align="center">
-  <img height="170" alt="GitHub stats" src="https://github-readme-stats.vercel.app/api?username=SanjayButCodes&show_icons=true&theme=tokyonight&hide_border=true" />
-  <img height="170" alt="Top languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=SanjayButCodes&layout=compact&theme=tokyonight&hide_border=true" />
+  <img height="180" alt="Profile details" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=SanjayButCodes&theme=tokyonight" />
+  <img height="180" alt="Top languages" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=SanjayButCodes&theme=tokyonight" />
+</p>
+<p align="center">
+  <img height="180" alt="Most used languages" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=SanjayButCodes&theme=tokyonight" />
+  <img height="180" alt="Stats" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=SanjayButCodes&theme=tokyonight" />
 </p>
